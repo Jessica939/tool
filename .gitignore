@@ -1,0 +1,17 @@
+# 打包产物
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 敏感配置
+.env
+
+# 系统
+.DS_Store
+Thumbs.db

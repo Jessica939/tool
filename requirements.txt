@@ -1,0 +1,7 @@
+openai
+Pillow
+pyperclip
+pynput
+plyer
+pystray
+pyinstaller
